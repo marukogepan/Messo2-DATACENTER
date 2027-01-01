@@ -243,6 +243,21 @@
 
         }
 
+        .credit-row{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .credit-row span:first-child{
+            text-align: left;
+        }
+
+        .credit-row span:last-child{
+            text-align: left;
+        }
+
     </style>
 </head>
 
@@ -594,6 +609,33 @@
                     <p>
                         ご理解のほど、よろしくお願いいたします。
                     </p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-item">
+
+                <button class="contact-header"
+                        onclick="toggleItem(this)">
+
+                    <span>Messo² DATACENTER</span>
+
+                    <span class="contact-icon">+</span>
+
+                </button>
+
+                <div class="contact-content">
+
+                    <div class="credit-row">
+                        <span>DIRECTION/DESIGN</span>
+                        <span>めそ²</span>
+                    </div>
+
+                    <div class="credit-row">
+                        <span>CODING</span>
+                        <span>ChatGPT</span>
+                    </div>
 
                 </div>
 
